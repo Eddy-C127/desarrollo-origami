@@ -1,0 +1,79 @@
+<odoo>
+    <record id="view_import_dispatch_list" model="ir.ui.view">
+        <field name="name">import.dispatch.list</field>
+        <field name="model">import.dispatch</field>
+        <field name="arch" type="xml">
+            <list string="Import Dispatches" decoration-info="state_id != False">
+                <field name="dispatch_number" decoration-bf="1"/>
+                <field name="boarding_name"/>
+                <field name="transport_document"/>
+                <field name="boarding_date"/>
+                <field name="arrival_date"/>
+                <field name="state_id" widget="badge"/> 
+            </list>
+        </field>
+    </record>
+
+    <record id="view_import_dispatch_form" model="ir.ui.view">
+        <field name="name">import.dispatch.form</field>
+        <field name="model">import.dispatch</field>
+        <field name="arch" type="xml">
+            <form string="Import Dispatch">
+                <header>
+                    <field name="state_id" widget="statusbar" options="{'clickable': '1'}"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <label for="dispatch_number" class="oe_edit_only"/>
+                        <h1>
+                            <field name="dispatch_number" placeholder="e.g., 23050IC04..."/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="Main Information">
+                            <field name="boarding_name"/>
+                            <field name="transport_document"/>
+                        </group>
+                        <group string="Logistics">
+                            <field name="boarding_date"/>
+                            <field name="arrival_date"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_import_dispatch_search" model="ir.ui.view">
+        <field name="name">import.dispatch.search</field>
+        <field name="model">import.dispatch</field>
+        <field name="arch" type="xml">
+            <search string="Search Dispatches">
+                <field name="dispatch_number"/>
+                <field name="boarding_name"/>
+                <field name="transport_document"/>
+                
+                <separator/>
+                
+                <filter string="With Arrival Date" name="has_arrival" domain="[('arrival_date', '!=', False)]"/>
+                
+                <group expand="0" string="Group By">
+                    <filter string="State" name="group_state" context="{'group_by': 'state_id'}"/>
+                    <filter string="Arrival Date" name="group_date" context="{'group_by': 'arrival_date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_import_dispatch" model="ir.actions.act_window">
+        <field name="name">Import Dispatches</field>
+        <field name="res_model">import.dispatch</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+          <p class="o_view_nocontent_smiling_face">
+            Create your first import dispatch
+          </p>
+        </field>
+    </record>
+
+</odoo>

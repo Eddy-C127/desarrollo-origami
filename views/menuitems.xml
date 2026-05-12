@@ -1,0 +1,20 @@
+<odoo>
+    <menuitem id="menu_import_dispatch_root" 
+              name="Imports" 
+              parent="purchase.menu_purchase_root" 
+              sequence="10"/>
+
+    <menuitem id="menu_import_dispatch" 
+              name="Dispatches" 
+              parent="menu_import_dispatch_root" 
+              action="action_import_dispatch" 
+              sequence="1"/>
+
+
+    <menuitem id="menu_import_dispatch_state"
+              name="Dispatch States"
+              parent="menu_import_dispatch_root"
+              action="action_import_dispatch_state"
+              sequence="99"/>
+
+</odoo>

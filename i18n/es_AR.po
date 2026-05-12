@@ -1,0 +1,278 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* custom_invoice_integration
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e-20260409\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-16 17:25+0000\n"
+"PO-Revision-Date: 2026-04-16 17:25+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_arrival_date
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_arrival_date
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__arrival_date
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_search
+msgid "Arrival Date"
+msgstr "Fecha de Arribo"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_boarding_date
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_boarding_date
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__boarding_date
+msgid "Boarding Date"
+msgstr "Fecha de Embarque"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_boarding_name
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_boarding_name
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__boarding_name
+msgid "Boarding Name"
+msgstr "Nombre de Embarque"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.actions.act_window,help:custom_invoice_integration.action_import_dispatch
+msgid "Create your first import dispatch"
+msgstr "Crea tu primer despacho de importación"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__create_uid
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch_state__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__create_date
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch_state__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,help:custom_invoice_integration.field_account_bank_statement_line__import_picking_date_done
+#: model:ir.model.fields,help:custom_invoice_integration.field_account_move__import_picking_date_done
+msgid "Date at which the transfer has been processed or cancelled."
+msgstr "Fecha en la que la transferencia ha sido procesada o cancelada."
+
+#. module: custom_invoice_integration
+#: model_terms:ir.actions.act_window,help:custom_invoice_integration.action_import_dispatch_state
+msgid ""
+"Define the states for your dispatches (e.g., In Transit, Customs, Released)."
+msgstr "Define los estados para tus despachos (Ej: En Tránsito, Aduana, Liberado)."
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_picking_weight
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_picking_weight
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_stock_picking__delivery_weight
+msgid "Delivery Weight"
+msgstr "Peso Remito"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_dispatch_number
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_dispatch_number
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__dispatch_number
+msgid "Dispatch Number"
+msgstr "Número de Despacho"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_state_name
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_state_name
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__state_id
+msgid "Dispatch State"
+msgstr "Estado del Despacho"
+
+#. module: custom_invoice_integration
+#: model:ir.actions.act_window,name:custom_invoice_integration.action_import_dispatch_state
+#: model:ir.ui.menu,name:custom_invoice_integration.menu_import_dispatch_state
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_state_list
+msgid "Dispatch States"
+msgstr "Estados de Despacho"
+
+#. module: custom_invoice_integration
+#: model:ir.ui.menu,name:custom_invoice_integration.menu_import_dispatch
+msgid "Dispatches"
+msgstr "Despachos"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__display_name
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch_state__display_name
+msgid "Display Name"
+msgstr "Nombre a Mostrar"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_search
+msgid "Group By"
+msgstr "Agrupar Por"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__id
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch_state__id
+msgid "ID"
+msgstr "ID"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_stock_picking_form_inherit_imports
+msgid "Import Data"
+msgstr "Datos de Importación"
+
+#. module: custom_invoice_integration
+#: model:ir.model,name:custom_invoice_integration.model_import_dispatch
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_dispatch_id
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_dispatch_id
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_form
+msgid "Import Dispatch"
+msgstr "Despacho de Importación"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_account_move_form_inherit_imports
+msgid "Import Dispatch Number"
+msgstr "Número de Despacho de Importación"
+
+#. module: custom_invoice_integration
+#: model:ir.model,name:custom_invoice_integration.model_import_dispatch_state
+msgid "Import Dispatch State"
+msgstr "Estado del Despacho de Importación"
+
+#. module: custom_invoice_integration
+#: model:ir.actions.act_window,name:custom_invoice_integration.action_import_dispatch
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_list
+msgid "Import Dispatches"
+msgstr "Despachos de Importación"
+
+#. module: custom_invoice_integration
+#: model:ir.ui.menu,name:custom_invoice_integration.menu_import_dispatch_root
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_account_move_form_inherit_imports
+msgid "Imports"
+msgstr "Importaciones"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_picking_location
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_picking_location
+msgid "Incoming Location"
+msgstr "Depósito de Ingreso"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__is_comex
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__is_comex
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_purchase_order__is_comex
+msgid "Is COMEX"
+msgstr "Es COMEX"
+
+#. module: custom_invoice_integration
+#: model:ir.model,name:custom_invoice_integration.model_account_move
+msgid "Journal Entry"
+msgstr "Asiento contable"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__write_uid
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch_state__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__write_date
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch_state__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_form
+msgid "Logistics"
+msgstr "Logística"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_form
+msgid "Main Information"
+msgstr "Información Principal"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_partner_id
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_partner_id
+msgid "PO Vendor"
+msgstr "Proveedor OC"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_picking_packages
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_picking_packages
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_stock_picking__packages_count
+msgid "Packages Count"
+msgstr "Cantidad de Bultos"
+
+#. module: custom_invoice_integration
+#: model:ir.model,name:custom_invoice_integration.model_purchase_order
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__purchase_order_id
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__purchase_order_id
+msgid "Purchase Order"
+msgstr "Orden de compra"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_account_move_form_inherit_imports
+msgid "Purchase Order and Receipt"
+msgstr "Orden de Compra y Recepción"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_picking_date_done
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_picking_date_done
+msgid "Receipt Date"
+msgstr "Fecha de Remito"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__last_picking_id
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__last_picking_id
+msgid "Receipt Order"
+msgstr "Orden de Recepción"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_search
+msgid "Search Dispatches"
+msgstr "Buscar Despachos"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch_state__name
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_search
+msgid "State"
+msgstr "Estado"
+
+#. module: custom_invoice_integration
+#: model:ir.model.constraint,message:custom_invoice_integration.constraint_import_dispatch_dispatch_number_uniq
+msgid "The dispatch number must be unique!"
+msgstr "¡El número de despacho debe ser único!"
+
+#. module: custom_invoice_integration
+#: model:ir.model.constraint,message:custom_invoice_integration.constraint_import_dispatch_state_name_uniq
+msgid "The state name must be unique!"
+msgstr "¡El nombre del estado debe ser único!"
+
+#. module: custom_invoice_integration
+#: model:ir.model,name:custom_invoice_integration.model_stock_picking
+msgid "Transfer"
+msgstr "Transferir "
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_bank_statement_line__import_transport_document
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_account_move__import_transport_document
+#: model:ir.model.fields,field_description:custom_invoice_integration.field_import_dispatch__transport_document
+msgid "Transport Document"
+msgstr "Documento de Transporte"
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_search
+msgid "With Arrival Date"
+msgstr "Con Fecha de Arribo"
+
+#. module: custom_invoice_integration
+#: model:ir.model.fields,help:custom_invoice_integration.field_account_bank_statement_line__import_partner_id
+#: model:ir.model.fields,help:custom_invoice_integration.field_account_move__import_partner_id
+msgid "You can find a vendor by its Name, TIN, Email or Internal Reference."
+msgstr "Puede encontrar un proveedor por su Nombre, CUIT, Email o Referencia Interna."
+
+#. module: custom_invoice_integration
+#: model_terms:ir.ui.view,arch_db:custom_invoice_integration.view_import_dispatch_form
+msgid "e.g., 23050IC04..."
+msgstr "Ej: 23050IC04..."

@@ -1,0 +1,23 @@
+<odoo>
+    <record id="view_import_dispatch_state_list" model="ir.ui.view">
+        <field name="name">import_dispatch_state.list</field>
+        <field name="model">import_dispatch_state</field>
+        <field name="arch" type="xml">
+            <list string="Dispatch States" editable="bottom">
+                <field name="name"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_import_dispatch_state" model="ir.actions.act_window">
+        <field name="name">Dispatch States</field>
+        <field name="res_model">import_dispatch_state</field>
+        <field name="view_mode">list</field> 
+        <field name="help" type="html">
+          <p class="o_view_nocontent_smiling_face">
+            Define the states for your dispatches (e.g., In Transit, Customs, Released).
+          </p>
+        </field>
+    </record>
+
+</odoo>

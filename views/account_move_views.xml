@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    
+    <record id="view_invoice_tree_inherit_dispatch" model="ir.ui.view">
+        <field name="name">account.move.in.invoice.tree.inherit.dispatch</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_invoice_tree"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//field[@name='invoice_date_due']" position="after">
+                <field name="import_dispatch_id" optional="show"/>
+            </xpath>
+            
+        </field>
+    </record>
+
+
+
+    <record id="view_account_move_form_inherit_imports" model="ir.ui.view">
+        <field name="name">account.move.form.inherit.imports</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//notebook" position="inside">
+
+
+                <page string="Imports"
+                    name="page_imports"
+                    invisible="move_type not in ['in_invoice', 'in_refund'] or not is_comex">
+                    
+                    <field name="is_comex" invisible="1"/>
+
+
+                    <group>
+                        <field name="import_dispatch_id" string="Import Dispatch Number"/>
+                        <field name="import_boarding_name" readonly="1"/>
+                        <field name="import_transport_document" readonly="1"/>
+                        <field name="import_boarding_date" readonly="1"/>                        
+                        <field name="import_arrival_date" readonly="1"/>
+                        <field name="import_state_name" readonly="1"/>
+                    </group>
+
+                    <group string="Purchase Order and Receipt">
+                        <field name="purchase_order_id" readonly="1"/>
+                        <field name="import_partner_id" readonly="1"/>
+
+                        <field name="last_picking_id" readonly="1"/>
+                        <field name="import_picking_date_done" readonly="1"/>
+                        <field name="import_picking_location" readonly="1"/>
+                        <field name="import_picking_packages" readonly="1"/>
+                        <field name="import_picking_weight" readonly="1"/>
+                    </group>
+
+
+                </page>
+            </xpath>
+
+        </field>
+    </record>
+</odoo>
